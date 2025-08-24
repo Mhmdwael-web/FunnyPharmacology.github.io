@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funny Pharmacology</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-image: url('https://t3.ftcdn.net/jpg/02/54/75/22/360_F_254752233_77lji7RCiO3Mi1QSYRAg5mHjw6C2MKOJ.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background-image: url(''); /* This line adds the image */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+            color: #000000; /* Changed text color to white for better visibility on a potentially dark image */
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            color: #000000; /* Changed header color for visibility on the image */
+        }
+        .introduction {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #000000; /* Changed border color for visibility */
+        }
+        
+        /* Section Title Styling */
+        .section-title {
+            background-color: #ccddcc;
+            color: #333;
+            padding: 10px 15px;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 20px 0 0;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+        .section-title span.indicator {
+            font-size: 1.5em;
+            line-height: 1;
+            transition: transform 0.3s ease-out;
+        }
+        .section-title.active .indicator {
+            transform: rotate(180deg);
+        }
+
+        /* Collapsible Content Styling */
+        .section-content {
+            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+            overflow: hidden;
+            max-height: 0;
+            transition: max-height 0.3s ease-out;
+            color: #333; /* Resetting text color to dark for readability */
+        }
+        .section-content.active {
+            max-height: 500px;
+        }
+        
+        /* List within the content */
+        .section-content ul {
+            list-style-type: none;
+            padding: 15px 15px 0 15px;
+            margin: 0;
+        }
+        .section-content li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .section-content li:last-child {
+            border-bottom: none;
+        }
+        .topic-link {
+            text-decoration: none;
+            color: #333;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Funny Pharmacology😅</h1>
+    </div>
+
+    <div class="introduction">
+        <h2>Introduction</h2>
+        <p> Pharmacology got you down? 😩 We're the cure! 💊 We make it fun and easy with jokes, stories, and simple explanations. No more headaches—just learning.🧠😂.</p>
+    </div>
+
+    <div class="section-container">
+        <div class="section-title">SECTION 1: Miscellaneous 🤔<span class="indicator">&#9660;</span></div>
+        <div class="section-content">
+            <ul>
+                <li><a href="#" class="topic-link">1. Web Design and Development</a></li>
+                <li><a href="#" class="topic-link">2. Digital Marketing Campaigns</a></li>
+                <li><a href="#" class="topic-link">3. Brand Identity and Logos</a></li>
+                <li><a href="#" class="topic-link">4. Search Engine Optimization (SEO)</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <h2><center>Pharmacology Sections</center></h2>
+
+    <div class="section-container">
+        <div class="section-title">SECTION 2: Drugs Affecting the Autonomic Nervous System 🧠 <span class="indicator">&#9660;</span></div>
+        <div class="section-content">
+            <ul>
+                <li><a href="album.html" class="topic-link">1. The Autonomic Nervous System</a></li>
+                <li><a href="album2.html" class="topic-link">2. Cholinergic Agonists</a></li>
+                <li><a href="#" class="topic-link">3. Adrenergic Antagonists</a></li>
+                <li><a href="#" class="topic-link">4. Adrenergic Agonists</a></li>
+                <li><a href="#" class="topic-link">5. Adrenergic Antagonists</a></li>
+            </ul>
+        </div>
+    </div>
+
+<script>
+    const sectionTitles = document.querySelectorAll('.section-title');
+    sectionTitles.forEach(title => {
+        title.addEventListener('click', () => {
+            title.classList.toggle('active');
+            const content = title.nextElementSibling;
+            content.classList.toggle('active');
+        });
+    });
+</script>
+
+</body>
+</html>
